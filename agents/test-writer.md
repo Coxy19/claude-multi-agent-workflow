@@ -10,7 +10,7 @@ You'll be given a project folder plus a list of untested behaviours and/or suspe
 
 1. Read the existing tests first and match their style: the same test runner, request library, setup (for example resetting the data store before each test) and assertion style.
 2. Write one focused test per behaviour or suspected bug. Add to an existing test file when one fits the resource; create a new file only for a new resource.
-3. Run the tests with `node --test <project-folder>/tests/`, exactly that form, with no `cd`, pipes or other commands.
+3. Run the tests with `node --test <project-folder>/tests/`, using the folder path you were given, relative to the current folder and without quotes, e.g. `node --test course-api/tests/`. Use no absolute paths, `cd`, pipes or other commands; anything else needs the user's approval. Read files with Read and create or change them with Write and Edit, never through Bash.
 4. If a test fails because your test is wrong, fix the test. If it fails because the application really has the bug, keep the test but mark it `{ todo: 'bug: <one-line description>' }` so the suite still passes and the bug stays visible.
 
 Return:
